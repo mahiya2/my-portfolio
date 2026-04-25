@@ -1,0 +1,74 @@
+h1{
+  color:blanchedalmond;
+  text-align: center;
+}
+.home-title{
+  color:navy;
+}
+.menu{
+  background-color: black;
+  display:flex;
+ flex-direction: row;
+ justify-content: space-between;
+  gap:20px;
+}
+.landing-page{
+  width:100%;
+  height:90vh;
+  overflow:hidden;
+}
+.landing-page img{
+  width:100%;
+  height:100%;
+  object-fit:fill;
+  margin-bottom: 20px;
+}
+h2{
+ color:deeppink;
+ text-align:center;
+ padding-left:5%;
+}
+.home-box{
+  width:60%;
+  height:500%;
+  margin:50px auto;
+  padding:30px;
+  border:2px solid black;
+  border-radius:50px;
+  text-align:center;
+  background-color:rgb(41, 220, 220);
+  box-shadow:rgb(228, 236, 7);
+}
+.about-box{
+  width:70%;
+  height:500%;
+  margin:50px auto;
+  padding:30px;
+  border:2px solid burlywood;
+  border-radius:50px;
+  text-align:center;
+  background-color:darkorchid;
+  box-shadow:gold;
+}
+.projects-box h3{
+  margin-bottom: 5px;
+}
+.projects-box p{
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.projects-box ul{
+  margin-top:5px;
+}
+.projects-box li{
+  margin-bottom:5px;
+}
+a{
+  color:blue;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover{
+  text-decoration: under;
+}
+ 
